@@ -28,7 +28,7 @@ const PrivacyPolicy = () => {
               <section>
                 <h2 className="text-2xl font-heading mb-4">1. Who We Are</h2>
                 <p className="text-muted-foreground mb-4">
-                  Wellness Genius is a free knowledge hub for wellness, fitness, hospitality and clinic operators, run by Andy Hall. It offers news, articles, Andy's Briefing, free resources, the AI Readiness Score, and the PULSE programme for operators and advisors who want to work with Andy.
+                  Wellness Genius is run by Andy Hall for wellness, fitness, hospitality and clinic operators. It offers news, articles, the Wellness Genius Briefing, free resources, the AI Readiness Score, the AI Payback Audit, and the PULSE programme for operators and advisors who want to work with Andy.
                 </p>
                 <p className="text-muted-foreground">
                   If you have any questions about this policy or how we handle your data, you can contact us at:
@@ -111,7 +111,7 @@ const PrivacyPolicy = () => {
               <section>
                 <h2 className="text-2xl font-heading mb-4">5a. Briefing, Downloads and PULSE Interest</h2>
                 <p className="text-muted-foreground mb-4">
-                  When you sign up for Andy's Briefing, download a guide (such as the PULSE Operator's AI Starter Guide), or register interest in PULSE, we store your details in our subscriber list. This may include:
+                  When you sign up for the Wellness Genius Briefing, download a guide (such as the PULSE Operator's AI Starter Guide), or register interest in PULSE, we store your details in our subscriber list. This may include:
                 </p>
                 <ul className="list-disc pl-6 text-muted-foreground mb-4">
                   <li>Email address and name (if provided)</li>
@@ -121,7 +121,7 @@ const PrivacyPolicy = () => {
                   <li>Email delivery and bounce status</li>
                 </ul>
                 <p className="text-muted-foreground mb-4">
-                  Signing up for a download or registering interest also adds you to Andy's Briefing. Registering interest in PULSE means Andy may contact you about it. We do not take payments on this website.
+                  Signing up for a download or registering interest also adds you to the weekly Wellness Genius Briefing. Registering interest in PULSE means Andy may contact you about it. We do not take payments on this website.
                 </p>
                 <p className="text-muted-foreground">
                   You can unsubscribe at any time using the link in any email or by contacting us directly.

@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { Menu, X, Sparkles, User, LogOut, ChevronDown } from "lucide-react";
+import { Menu, X, User, LogOut, ChevronDown } from "lucide-react";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -56,7 +56,7 @@ const Header = () => {
     { href: "/news", label: "News" },
     { href: "/insights", label: "Articles", dropdown: [
       { href: "/insights", label: "Articles" },
-      { href: "/briefing", label: "Andy's Briefing" },
+      { href: "/briefing", label: "Briefing" },
     ]},
     { href: "/resources", label: "Resources" },
     { href: "/ai-readiness", label: "Readiness Score" },
@@ -67,7 +67,8 @@ const Header = () => {
       { href: "/sectors/clinics", label: "Clinics" },
       { href: "/sectors/country-clubs", label: "Country Clubs" },
     ]},
-    { href: "/pulse", label: "Work with Andy" },
+    { href: "/ai-payback-audit", label: "Payback Audit" },
+    { href: "/pulse", label: "PULSE" },
   ];
   const mobileLinks = navLinks.flatMap((l) => l.dropdown ?? [l]).filter((l, i, arr) => arr.findIndex((x) => x.href === l.href) === i);
 
@@ -164,9 +165,8 @@ const Header = () => {
               )
             )}
             <Button variant="accent" size="sm" asChild className="gap-1.5">
-              <Link to="/newsletter">
-                <Sparkles size={14} />
-                Get the free briefing
+              <Link to="/ai-payback-audit">
+                Book the audit
               </Link>
             </Button>
           </div>
@@ -209,9 +209,8 @@ const Header = () => {
 
               <div className="mt-3 px-3">
                 <Button variant="accent" asChild className="w-full gap-2">
-                  <Link to="/newsletter" onClick={() => setIsMenuOpen(false)}>
-                    <Sparkles size={16} />
-                    Get the free briefing
+                  <Link to="/ai-payback-audit" onClick={() => setIsMenuOpen(false)}>
+                    Book the audit
                   </Link>
                 </Button>
               </div>

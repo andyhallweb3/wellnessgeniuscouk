@@ -12,7 +12,7 @@ const common = {
   privacy: { label: "Privacy Readiness Check", href: "/privacy-readiness", description: "Check how ready you are to use guest and member data with AI safely." },
   news: { label: "News and Operator Intel", href: "/news", description: "The week's wellness, hospitality and AI news, filtered for operators." },
   articles: { label: "Articles", href: "/insights", description: "Practical articles on AI, engagement and operations." },
-  briefing: { label: "Andy's Briefing", href: "/briefing", description: "Archive of Andy Hall's LinkedIn newsletter issues." },
+  briefing: { label: "Wellness Genius Briefing", href: "/briefing", description: "Archive of Andy Hall's weekly briefing issues." },
   resources: { label: "Free playbooks and downloads", href: "/resources", description: "Checklists, decks and guides. Free with your email." },
 };
 

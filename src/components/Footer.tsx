@@ -22,7 +22,7 @@ const Footer = () => {
               Get insights delivered
             </h2>
             <p className="text-primary-foreground/70 mb-8">
-              Monthly insights on AI automation, wellness tech, and growth strategies. No spam, just value.
+              The Wellness Genius Briefing: weekly wellness, hospitality and AI intelligence. No spam, just value.
             </p>
             <form
               onSubmit={(e) => subscribe(e, "footer")}
@@ -58,7 +58,7 @@ const Footer = () => {
             <div className="sm:col-span-2 lg:col-span-1">
               <img src={logo} alt="Wellness Genius" className="h-12 w-auto mb-4" />
               <p className="text-primary-foreground/70 text-sm mb-4">
-                AI-powered growth and automation for wellness, fitness, and hospitality businesses.
+                Independent AI and software payback audits for gym, spa and hotel operators, with PULSE for roll-out.
               </p>
               <a 
                 href="mailto:andy@wellnessgenius.co.uk" 
@@ -109,7 +109,7 @@ const Footer = () => {
                 </li>
                 <li>
                   <Link to="/briefing" className="hover:text-primary-foreground transition-colors">
-                    Andy's Briefing
+                    Wellness Genius Briefing
                   </Link>
                 </li>
                 <li>
@@ -154,8 +154,13 @@ const Footer = () => {
                   </Link>
                 </li>
                 <li>
+                  <Link to="/ai-payback-audit" className="hover:text-primary-foreground transition-colors">
+                    AI Payback Audit
+                  </Link>
+                </li>
+                <li>
                   <Link to="/pulse" className="hover:text-primary-foreground transition-colors">
-                    Work with Andy
+                    PULSE
                   </Link>
                 </li>
               </ul>

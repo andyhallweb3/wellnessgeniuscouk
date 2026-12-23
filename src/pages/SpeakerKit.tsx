@@ -11,7 +11,7 @@ const topics = [
   {
     icon: Bot,
     title: "AI Agents for Business",
-    description: "How to identify, build, and deploy AI agents that actually work — without the hype.",
+    description: "How to identify, build, and deploy AI agents that actually work, without the hype.",
     formats: ["Keynote", "Workshop", "Panel"],
   },
   {
@@ -23,13 +23,13 @@ const topics = [
   {
     icon: Lightbulb,
     title: "AI Readiness for Leadership",
-    description: "How to assess whether your organisation is truly ready for AI — and what to fix first.",
+    description: "How to assess whether your organisation is truly ready for AI, and what to fix first.",
     formats: ["Workshop", "Executive Briefing"],
   },
   {
     icon: Users,
     title: "The Future of Wellness Tech",
-    description: "Where technology and wellbeing intersect — trends, opportunities, and pitfalls.",
+    description: "Where technology and wellbeing intersect: trends, opportunities, and pitfalls.",
     formats: ["Keynote", "Panel"],
   },
 ];
@@ -38,7 +38,7 @@ const SpeakerKit = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>Speaker Kit — Andy Hall | Wellness Genius</title>
+        <title>Speaker Kit: Andy Hall | Wellness Genius</title>
         <meta name="description" content="Book Andy Hall for keynotes, workshops, and panels on AI, automation, and the future of wellness tech." />
       </Helmet>
       <Header />
@@ -93,8 +93,8 @@ const SpeakerKit = () => {
             </h2>
             <div className="space-y-4 text-muted-foreground">
               <p>
-                Andy Hall, BSc, EMBA, is the founder of Wellness Genius, helping wellness, fitness, and hospitality 
-                businesses scale through intelligent automation and AI agents.
+                Andy Hall, BSc, EMBA is the founder of Wellness Genius. He advises gym, spa and hotel operators
+                on getting measurable payback from AI and software, with no software commission.
               </p>
               <p>
                 With a background spanning digital transformation, product development, and the wellness 

@@ -1,5 +1,5 @@
 /**
- * Andy's Briefing: archive of Andy Hall's LinkedIn newsletter "Wellness, Web3 and AI".
+ * Wellness Genius Briefing: archive of Andy Hall's LinkedIn newsletter issues.
  * Newsletter: https://www.linkedin.com/newsletters/wellness-web3-and-ai-7063427227111038976
  *
  * This file is the single source for the archive and for repurposed content later

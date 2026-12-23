@@ -94,7 +94,7 @@ const Contact = () => {
                 <div>
                   <h3 className="font-semibold mb-1">Free • No commitment</h3>
                   <p className="text-sm text-muted-foreground">
-                    Walk away with 3 actionable ideas — even if we never work together.
+                    Walk away with 3 actionable ideas, even if we never work together.
                   </p>
                 </div>
               </div>

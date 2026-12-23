@@ -16,16 +16,16 @@ const NewsletterSignup = () => {
   return (
     <>
       <Helmet>
-        <title>Subscribe to Wellness Genius | AI Strategy for Wellness Executives</title>
+        <title>Wellness Genius Briefing | Weekly intelligence for operators</title>
         <meta 
           name="description" 
-          content="Weekly AI insights for wellness industry leaders. Strategic automation guidance, industry intelligence, and transformation strategies for CEOs, founders, and senior operators." 
+          content="The weekly Wellness Genius Briefing for gym, spa and hotel operators. Practical AI and software payback notes, industry intelligence and operator signals." 
         />
         {/* Open Graph / Facebook */}
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.wellnessgenius.co.uk/newsletter" />
-        <meta property="og:title" content="Subscribe to Wellness Genius | AI Strategy Newsletter" />
-        <meta property="og:description" content="Join 2,600+ wellness executives getting weekly AI strategy insights. Strategic automation guidance, industry intelligence, and transformation playbooks." />
+        <meta property="og:title" content="Wellness Genius Briefing | Weekly intelligence for operators" />
+        <meta property="og:description" content="Join operators getting the weekly Wellness Genius Briefing: AI and software payback notes, industry intelligence and practical next steps." />
         <meta property="og:image" content="https://www.wellnessgenius.co.uk/images/wellness-genius-news-og.png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
@@ -34,8 +34,8 @@ const NewsletterSignup = () => {
         {/* Twitter Card */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:url" content="https://www.wellnessgenius.co.uk/newsletter" />
-        <meta name="twitter:title" content="Subscribe to Wellness Genius | AI Strategy Newsletter" />
-        <meta name="twitter:description" content="Join 2,600+ wellness executives getting weekly AI strategy insights. No fluff—just actionable intelligence." />
+        <meta name="twitter:title" content="Wellness Genius Briefing | Weekly intelligence for operators" />
+        <meta name="twitter:description" content="The weekly Wellness Genius Briefing for operators. Practical intelligence, no fluff." />
         <meta name="twitter:image" content="https://www.wellnessgenius.co.uk/images/wellness-genius-news-og.png" />
       </Helmet>
 
@@ -56,13 +56,13 @@ const NewsletterSignup = () => {
             <div className="text-center space-y-2">
               <div className="inline-flex items-center gap-2 bg-primary/10 text-primary px-3 py-1 rounded-full text-sm font-medium mb-2">
                 <Sparkles className="h-4 w-4" />
-                Free Weekly Intelligence
+                Weekly briefing
               </div>
               <h1 className="text-2xl font-bold text-foreground">
-                AI Strategy for Wellness Leaders
+                Wellness Genius Briefing
               </h1>
               <p className="text-muted-foreground">
-                Join 2,600+ executives and senior operators getting strategic AI insights for the wellness industry.
+                Weekly wellness, hospitality and AI intelligence for gym, spa and hotel operators.
               </p>
             </div>
 
@@ -81,7 +81,7 @@ const NewsletterSignup = () => {
                 { icon: TrendingUp, text: "Strategic AI trends shaping the wellness economy" },
                 { icon: Building2, text: "Transformation playbooks from industry leaders" },
                 { icon: Sparkles, text: "Automation ROI frameworks for decision-makers" },
-                { icon: CheckCircle, text: "No fluff—actionable insights only" },
+                { icon: CheckCircle, text: "No fluff, actionable insights only" },
               ].map((benefit, i) => (
                 <li key={i} className="flex items-start gap-2">
                   <benefit.icon className="h-4 w-4 text-primary mt-0.5 shrink-0" />
