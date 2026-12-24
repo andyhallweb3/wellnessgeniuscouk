@@ -14,9 +14,9 @@ interface LeadFormProps {
 
 const LeadForm = ({
   source,
-  title = "Get the free briefing",
+  title = "Get the free Wellness Genius Briefing",
   description = "Weekly wellness, hospitality and AI intelligence. Free. Unsubscribe any time.",
-  buttonLabel = "Get the free briefing",
+  buttonLabel = "Get the Briefing",
   compact = false,
 }: LeadFormProps) => {
   const [name, setName] = useState("");

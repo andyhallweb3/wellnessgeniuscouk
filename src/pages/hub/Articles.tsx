@@ -151,7 +151,7 @@ const Articles = () => {
     `shrink-0 whitespace-nowrap px-2.5 py-1 rounded-full text-xs font-medium transition-colors ${active ? "bg-accent text-accent-foreground" : "bg-secondary text-muted-foreground hover:text-foreground"}`;
 
   return (
-    <HubLayout title="Articles" description="Andy's Briefing issues, guides and explainers on wellness, hospitality and AI.">
+    <HubLayout title="Articles" description="Wellness Genius Briefing issues, guides and explainers on wellness, hospitality and AI.">
       <div className="container-wide px-4 lg:px-12 max-w-6xl">
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-4">
           <h1 className="text-xl sm:text-2xl lg:text-3xl font-bold tracking-tight">Articles</h1>
@@ -166,7 +166,7 @@ const Articles = () => {
               <BriefingCover image={featured.image} title={featured.title} className="h-full w-full" />
             </div>
             <div className="min-w-0">
-              <p className="text-xs font-semibold text-accent mb-1">Latest from Andy's Briefing</p>
+              <p className="text-xs font-semibold text-accent mb-1">Latest from the Wellness Genius Briefing</p>
               <h2 className="text-lg sm:text-2xl font-bold leading-tight mb-2 group-hover:text-accent transition-colors">{featured.title}</h2>
               <p className="text-xs text-muted-foreground mb-2">{fmt(featured.date)}</p>
               <p className="text-sm text-muted-foreground mb-3">{featured.keyTakeaways?.[0] ?? featured.summary}</p>

@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -22,6 +23,7 @@ import SharedReport from "./pages/SharedReport";
 import SpeakerKit from "./pages/SpeakerKit";
 import Articles from "./pages/hub/Articles";
 import Pulse from "./pages/hub/Pulse";
+import AiPaybackAudit from "./pages/hub/AiPaybackAudit";
 import BlogPost from "./pages/BlogPost";
 import LatestNews from "./pages/LatestNews";
 import NewsletterAdmin from "./pages/NewsletterAdmin";
@@ -55,15 +57,10 @@ import CvScore from "./pages/CvScore";
 
 const queryClient = new QueryClient();
 
-const App = () => (
-  <QueryClientProvider client={queryClient}>
-    <AuthProvider>
-      <TooltipProvider>
-        <Toaster />
-        <Sonner />
-        <BrowserRouter>
-          <ScrollToTop />
-          <Routes>
+export const AppRoutes = () => (
+  <>
+    <ScrollToTop />
+    <Routes>
             <Route path="/" element={<HubHome />} />
             <Route path="/resources" element={<HubResources />} />
             <Route path="/sectors" element={<SectorsIndex />} />
@@ -101,10 +98,11 @@ const App = () => (
             <Route path="/privacy-readiness/start" element={<PrivacyReadinessAssessment />} />
             <Route path="/privacy-readiness/results" element={<PrivacyReadinessResults />} />
             <Route path="/speaker-kit" element={<SpeakerKit />} />
-            <Route path="/services" element={<Navigate to="/" replace />} />
+            <Route path="/services" element={<Navigate to="/pulse" replace />} />
             <Route path="/software" element={<Navigate to="/" replace />} />
             <Route path="/insights" element={<Articles />} />
             <Route path="/pulse" element={<Pulse />} />
+            <Route path="/ai-payback-audit" element={<AiPaybackAudit />} />
             <Route path="/work-with-andy" element={<Navigate to="/pulse" replace />} />
             <Route path="/articles" element={<Navigate to="/insights" replace />} />
             <Route path="/insights/:slug" element={<BlogPost />} />
@@ -155,11 +153,28 @@ const App = () => (
           </Routes>
           {/* AI advisor floating button hidden while the site runs as a free hub. */}
           {/* Site tour removed: it introduced the AI advisor. */}
-          <CookieConsent />
-        </BrowserRouter>
+    <CookieConsent />
+  </>
+);
+
+export const AppProviders = ({ children }: { children: ReactNode }) => (
+  <QueryClientProvider client={queryClient}>
+    <AuthProvider>
+      <TooltipProvider>
+        <Toaster />
+        <Sonner />
+        {children}
       </TooltipProvider>
     </AuthProvider>
   </QueryClientProvider>
+);
+
+const App = () => (
+  <AppProviders>
+    <BrowserRouter>
+      <AppRoutes />
+    </BrowserRouter>
+  </AppProviders>
 );
 
 export default App;

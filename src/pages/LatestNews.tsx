@@ -296,7 +296,7 @@ const LatestNews = () => {
   const [refreshing, setRefreshing] = useState(false);
   const [activeFilter, setActiveFilter] = useState("All");
   const [activeSector, setActiveSector] = useState<string>(() => {
-    const p = new URLSearchParams(window.location.search).get("sector");
+    const p = searchParams.get("sector");
     return SECTOR_FILTERS.some((f) => f.key === p) ? (p as string) : "all";
   });
   const chooseSector = (key: string) => {
@@ -555,7 +555,7 @@ const LatestNews = () => {
         <section className="px-4 lg:px-12 pb-2">
           <div className="container-wide flex flex-wrap items-center justify-between gap-2">
             <h1 className="text-xl sm:text-2xl lg:text-3xl font-bold tracking-tight">Operator news <span className="text-muted-foreground font-normal text-sm sm:text-base">{dateRange}</span></h1>
-            <a href="#digest" className="text-xs sm:text-sm font-semibold text-accent hover:underline whitespace-nowrap">Get the free briefing</a>
+            <a href="#digest" className="text-xs sm:text-sm font-semibold text-accent hover:underline whitespace-nowrap">Get the Briefing</a>
           </div>
         </section>
 
@@ -766,7 +766,7 @@ const LatestNews = () => {
                         </article>,
                         index === 5 ? (
                           <div key="inline-signup" className="col-span-full">
-                            <LeadForm compact source="news-inline" title="Get the free weekly briefing" />
+                            <LeadForm compact source="news-inline" title="Get the free Wellness Genius Briefing" />
                           </div>
                         ) : null,
                       ];
@@ -835,9 +835,9 @@ const LatestNews = () => {
               <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-accent/10 text-accent mb-6">
                 <Mail size={24} />
               </div>
-              <h2 className="text-2xl lg:text-3xl mb-4">Get the weekly intelligence digest</h2>
+              <h2 className="text-2xl lg:text-3xl mb-4">Get the weekly Wellness Genius Briefing</h2>
               <p className="text-muted-foreground mb-8 max-w-lg mx-auto">
-                The top operator signals delivered to your inbox every week. Commercial context included.
+                Weekly wellness, hospitality and AI intelligence, delivered to your inbox. Commercial context included.
               </p>
               <form 
                 onSubmit={(e) => subscribe(e, "news-page-bottom")}

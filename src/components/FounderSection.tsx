@@ -7,14 +7,13 @@ const FounderSection = () => {
       <div className="container-wide">
         <div className="max-w-4xl mx-auto">
           <p className="text-sm font-semibold text-accent uppercase tracking-wider mb-3 text-center">
-            Who's Behind This
+            Who is behind this
           </p>
           <h2 className="text-3xl lg:text-4xl mb-12 tracking-tight text-center">
             Built by an operator, for operators
           </h2>
 
           <div className="flex flex-col md:flex-row gap-8 items-start">
-            {/* Photo */}
             <div className="flex-shrink-0 mx-auto md:mx-0">
               <img
                 src={andyHeadshot}
@@ -23,15 +22,13 @@ const FounderSection = () => {
               />
             </div>
 
-            {/* Bio */}
             <div className="flex-1">
               <h3 className="text-xl font-semibold mb-1">Andy Hall, BSc, EMBA</h3>
-              <p className="text-accent text-sm mb-4">Founder &amp; CEO, Wellness Genius</p>
-              
+              <p className="text-accent text-sm mb-4">Founder, Wellness Genius</p>
+
               <p className="text-muted-foreground mb-4 leading-relaxed">
-                20+ years building wellness, health-tech, and digital platforms across the UK, Europe, and Asia.
-                Sold wellness technology into 42 global
-                fitness brands. Now helping operators cut through AI hype and implement what actually works.
+                Andy Hall, BSc, EMBA is the founder of Wellness Genius. He advises gym, spa and hotel operators
+                on getting measurable payback from AI and software, with no software commission.
               </p>
 
               <div className="flex flex-wrap gap-4 items-center mb-6">
@@ -54,7 +51,6 @@ const FounderSection = () => {
                   Twitter
                 </a>
               </div>
-
             </div>
           </div>
         </div>

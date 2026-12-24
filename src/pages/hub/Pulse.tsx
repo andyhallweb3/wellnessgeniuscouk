@@ -6,8 +6,7 @@ import HubLayout from "@/components/hub/HubLayout";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { captureLead } from "@/lib/leads";
-
-const BOOK_CALL = "https://calendly.com/andy-wellnessgenius";
+import { BOOK_CALL_URL as BOOK_CALL } from "@/lib/site";
 
 type Track = "operator" | "advisor";
 type Tier = "community" | "cohort" | "advisory";
@@ -81,9 +80,10 @@ const TIERS: { key: Tier; title: string; text: string; note?: string }[] = [
 
 const FAQ = [
   { q: "How much does it cost?", a: "Pricing depends on the track, the format and the size of your estate, so we share it on a short call once we understand what you need. There is no checkout on this page." },
-  { q: "Is the rest of Wellness Genius still free?", a: "Yes. News, articles, Andy's Briefing, resources and the AI Readiness Score stay free. PULSE is for teams who want hands-on help." },
+  { q: "Is the rest of Wellness Genius still free?", a: "Yes. News, articles, the Wellness Genius Briefing, resources and the AI Readiness Score stay free. PULSE is for teams who want hands-on help." },
   { q: "Do we need a big tech budget or a data team?", a: "No. Pinpoint starts with one metric and the systems you already have. If something new is worth buying, you will know why and what it should return." },
-  { q: "Will you sell us software?", a: "No. The aim is a measurable commercial result. Tool and supplier choices are made on your terms against your metric." },
+  { q: "Will you sell us software?", a: "The work is independent advice with no software commission. Tool and supplier choices are made on your terms against your metric." },
+  { q: "Where should we start?", a: "Start with the AI Payback Audit. It shows what to keep, fix or cut in 10 working days, then PULSE turns the proven fixes into routine and rolls them out." },
   { q: "What happens after I register interest?", a: "Andy will get in touch to understand your business and suggest the right starting point. You can also book a call straight away." },
   { q: "Can advisors become certified now?", a: "The advisor track is open for interest. A certified advisor directory is planned, and people who register interest will hear first." },
 ];
@@ -145,7 +145,7 @@ const GuideDownload = () => {
           </form>
         )}
         <p className="text-xs text-muted-foreground mt-2">
-          We will also send you Andy's Briefing. Unsubscribe any time. See our <a href="/privacy" className="underline">privacy policy</a>.
+          We will also send you the weekly Wellness Genius Briefing. Unsubscribe any time. See our <a href="/privacy" className="underline">privacy policy</a>.
         </p>
       </div>
     </div>
@@ -233,9 +233,10 @@ const Pulse = () => (
           Hotels, spas, clubs and clinics are buying AI and new technology faster than they are measuring what it returns.
           Tools get switched on, pilots drift, and nobody can say whether revenue, margin or retention moved.
           PULSE is a simple five-phase method that starts with one commercial number and only scales what moves it.
+          Most groups start with the <Link to="/ai-payback-audit" className="text-accent underline">AI Payback Audit</Link>, which shows what to keep, fix or cut before a wider roll-out.
         </p>
         <div className="flex flex-col sm:flex-row gap-3">
-          <Button variant="accent" asChild><a href="#register">Register interest <ArrowRight size={16} /></a></Button>
+          <Button variant="accent" asChild><Link to="/ai-payback-audit">Start with the AI Payback Audit <ArrowRight size={16} /></Link></Button>
           <Button variant="outline" asChild><a href={BOOK_CALL} target="_blank" rel="noopener noreferrer"><CalendarClock size={16} /> Book a call</a></Button>
         </div>
         <p className="text-sm text-muted-foreground mt-5">Led by Andy Hall, BSc, EMBA.</p>
@@ -326,7 +327,8 @@ const Pulse = () => (
       </section>
 
       <p className="text-sm text-muted-foreground">
-        Not ready yet? Start with the free <Link to="/ai-readiness" className="underline">AI Readiness Score</Link> or the{" "}
+        Start with the <Link to="/ai-payback-audit" className="underline">AI Payback Audit</Link>, or use the free{" "}
+        <Link to="/ai-readiness" className="underline">AI Readiness Score</Link> and the{" "}
         <Link to="/news" className="underline">latest news</Link>.
       </p>
     </div>

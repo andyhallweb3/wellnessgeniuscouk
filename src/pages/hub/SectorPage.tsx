@@ -20,7 +20,7 @@ const SectorPage = () => {
             <p className="text-xs font-semibold text-accent">{sector.name}</p>
             <h1 className="text-xl sm:text-2xl lg:text-3xl font-bold tracking-tight">{sector.headline}</h1>
           </div>
-          <a href="#briefing" className="shrink-0 self-start sm:self-auto text-xs sm:text-sm font-semibold text-accent hover:underline">Get the free briefing</a>
+          <a href="#briefing" className="shrink-0 self-start sm:self-auto text-xs sm:text-sm font-semibold text-accent hover:underline">Get the Briefing</a>
         </div>
 
         <div className="flex gap-2 overflow-x-auto no-scrollbar -mx-1 px-1 mb-4">
@@ -61,7 +61,7 @@ const SectorPage = () => {
 
         {issues.length > 0 && (
           <>
-            <h2 className="text-xl font-semibold mb-4">From Andy's Briefing</h2>
+            <h2 className="text-xl font-semibold mb-4">From the Wellness Genius Briefing</h2>
             <ul className="space-y-2 mb-12">
               {issues.map((i) => (
                 <li key={i.slug}><Link to={`/briefing/${i.slug}`} className="text-accent hover:underline">{i.title}</Link></li>

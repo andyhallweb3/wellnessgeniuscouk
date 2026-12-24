@@ -1,6 +1,7 @@
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync, existsSync } from "node:fs";
 
-const sourcePath = "dist/index.html";
+const prerenderedPath = "dist/cv-score/index.html";
+const sourcePath = existsSync(prerenderedPath) ? prerenderedPath : "dist/spa.html";
 const title = "Score your CV for hospitality, fitness and wellness roles | Wellness Genius";
 const description =
   "For people working in hotels, spas, gyms, clinics and clubs. Upload a CV and get a score out of 10, with the fixes to make first.";
@@ -8,11 +9,12 @@ const url = "https://wellnessgenius.co.uk/cv-score";
 
 const original = readFileSync(sourcePath, "utf8");
 const image = original.match(/<meta property="og:image" content="([^"]*)"/)?.[1];
-if (!image) throw new Error("Built index.html is missing og:image");
+if (!image) throw new Error(`${sourcePath} is missing og:image`);
 
 function replaceTag(html, pattern, replacement, label) {
+  if (html.includes(replacement)) return html;
   const next = html.replace(pattern, replacement);
-  if (next === html) throw new Error(`Could not replace ${label} in dist/index.html`);
+  if (next === html) throw new Error(`Could not replace ${label} in ${sourcePath}`);
   return next;
 }
 

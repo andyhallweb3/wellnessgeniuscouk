@@ -10,12 +10,12 @@ const formatDate = (d: string) => new Date(d).toLocaleDateString("en-GB", { day:
 const Briefing = () => {
   const issues = sortedIssues();
   return (
-    <HubLayout title="Andy's Briefing" description="Thought leadership from Andy Hall on wellness, hospitality and AI. Archive of the Wellness, Web3 and AI LinkedIn newsletter.">
+    <HubLayout title="Wellness Genius Briefing" description="The weekly Wellness Genius Briefing from Andy Hall on wellness, hospitality and AI.">
       <div className="container-wide px-6 lg:px-12 max-w-4xl">
         <p className="text-sm font-semibold text-accent mb-2">Thought leadership</p>
-        <h1 className="text-3xl lg:text-5xl font-bold tracking-tight mb-4">Andy's Briefing</h1>
+        <h1 className="text-3xl lg:text-5xl font-bold tracking-tight mb-4">Wellness Genius Briefing</h1>
         <p className="text-lg text-muted-foreground mb-6">
-          Every issue of Andy Hall's LinkedIn newsletter, Wellness, Web3 and AI, in one place.
+          Every issue of Andy Hall's weekly briefing on wellness, hospitality and AI, in one place.
         </p>
         <a href={LINKEDIN_NEWSLETTER_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-sm text-accent hover:underline mb-10">
           Subscribe on LinkedIn <ExternalLink size={14} />

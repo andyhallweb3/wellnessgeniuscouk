@@ -5,7 +5,27 @@
   "rewrites": [
     { "source": "/cv-score", "destination": "/cv-score/index.html" },
     { "source": "/cv-score/", "destination": "/cv-score/index.html" },
-    { "source": "/(.*)", "destination": "/index.html" }
+    { "source": "/ai-payback-audit", "destination": "/ai-payback-audit/index.html" },
+    { "source": "/pulse", "destination": "/pulse/index.html" },
+    { "source": "/services", "destination": "/services/index.html" },
+    { "source": "/insights", "destination": "/insights/index.html" },
+    { "source": "/news", "destination": "/news/index.html" },
+    { "source": "/briefing", "destination": "/briefing/index.html" },
+    { "source": "/resources", "destination": "/resources/index.html" },
+    { "source": "/ai-readiness", "destination": "/ai-readiness/index.html" },
+    { "source": "/newsletter", "destination": "/newsletter/index.html" },
+    { "source": "/speaker-kit", "destination": "/speaker-kit/index.html" },
+    { "source": "/sectors", "destination": "/sectors/index.html" },
+    { "source": "/sectors/hotels-spas", "destination": "/sectors/hotels-spas/index.html" },
+    { "source": "/sectors/fitness", "destination": "/sectors/fitness/index.html" },
+    { "source": "/sectors/clinics", "destination": "/sectors/clinics/index.html" },
+    { "source": "/sectors/country-clubs", "destination": "/sectors/country-clubs/index.html" },
+    { "source": "/privacy", "destination": "/privacy/index.html" },
+    { "source": "/terms", "destination": "/terms/index.html" },
+    { "source": "/cookies", "destination": "/cookies/index.html" },
+    { "source": "/privacy-playbook", "destination": "/privacy-playbook/index.html" },
+    { "source": "/privacy-readiness", "destination": "/privacy-readiness/index.html" },
+    { "source": "/(.*)", "destination": "/spa.html" }
   ],
   "headers": [
     {

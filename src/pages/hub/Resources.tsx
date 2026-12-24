@@ -17,7 +17,7 @@ const DOWNLOADS = [
 const LINKS = [
   { label: "News and Operator Intel", href: "/news", description: "The week's news, filtered for operators." },
   { label: "Articles", href: "/insights", description: "Practical articles and guides." },
-  { label: "Andy's Briefing", href: "/briefing", description: "Archive of Andy Hall's LinkedIn newsletter." },
+  { label: "Wellness Genius Briefing", href: "/briefing", description: "Archive of Andy Hall's weekly briefing issues." },
   { label: "AI Readiness Score", href: "/ai-readiness", description: "Free assessment with your score by pillar." },
   { label: "Privacy Readiness Check", href: "/privacy-readiness", description: "Check your data and AI privacy basics." },
   { label: "Privacy Playbook", href: "/privacy-playbook", description: "Guidance on data, consent and AI." },
