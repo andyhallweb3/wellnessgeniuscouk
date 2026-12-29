@@ -34,6 +34,16 @@ const topics = [
   },
 ];
 
+// Past speaking events. Edit a name here; set pending: true until the exact public name is confirmed.
+const pastSpeakingEvents = [
+  { name: "Spa Life UK" },
+  { name: "Fitness Technology Summit" },
+  { name: "FIBO" },
+  { name: "Web3 Summit, Lisbon" },
+  { name: "Sports convention, Lausanne", pending: true },
+  { name: "Connected Fitness, Los Angeles", pending: true },
+];
+
 const SpeakerKit = () => {
   return (
     <div className="min-h-screen bg-background">
@@ -129,6 +139,32 @@ const SpeakerKit = () => {
                 @andy_web_3
               </a>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Past speaking */}
+      <section className="section-padding">
+        <div className="container-wide">
+          <div className="max-w-3xl">
+            <h2 className="text-2xl lg:text-3xl mb-6 tracking-tight">
+              Where Andy has spoken
+            </h2>
+            <p className="text-muted-foreground mb-6">
+              Andy has shared the stage at fitness, spa, sport and technology events in the UK, Europe and the US, including:
+            </p>
+            <ul className="space-y-3">
+              {pastSpeakingEvents.map((event) => (
+                <li key={event.name} className="flex flex-wrap items-center gap-2 text-muted-foreground">
+                  <span>{event.name}</span>
+                  {event.pending ? (
+                    <span className="px-3 py-1 rounded-full bg-secondary text-xs font-medium text-muted-foreground">
+                      name to confirm
+                    </span>
+                  ) : null}
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </section>
